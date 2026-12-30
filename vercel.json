@@ -18,6 +18,9 @@
 
     { "source": "/diagnosticodogestor", "destination": "https://diagnostico-do-gestor-six.vercel.app/diagnosticodogestor" },
     { "source": "/diagnosticodogestor/", "destination": "https://diagnostico-do-gestor-six.vercel.app/diagnosticodogestor" },
-    { "source": "/diagnosticodogestor/:path*", "destination": "https://diagnostico-do-gestor-six.vercel.app/diagnosticodogestor/:path*" }
+    { "source": "/diagnosticodogestor/:path*", "destination": "https://diagnostico-do-gestor-six.vercel.app/diagnosticodogestor/:path*" },
+
+    { "source": "/consultoria", "destination": "https://connectabil-chro-hub.vercel.app/consultoria" },
+    { "source": "/consultoria/:path*", "destination": "https://connectabil-chro-hub.vercel.app/consultoria/:path*" }
   ]
 }
